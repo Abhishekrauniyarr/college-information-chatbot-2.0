@@ -1,0 +1,236 @@
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Green Valley College | AI Assistant</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 750px;
+            height: 85vh;
+            background: #ffffff;
+            border-radius: 16px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 15px 50px #0005;
+        }
+
+        /* Header */
+
+        .header {
+            background: #1e293b;
+            color: white;
+            padding: 22px;
+            text-align: center;
+        }
+
+        .header h2 {
+            font-size: 22px;
+            margin-bottom: 6px;
+        }
+
+        .header p {
+            color: #cbd5e1;
+            font-size: 13px;
+        }
+
+        /* Chat area */
+
+        .chat-area {
+            flex: 1;
+            padding: 25px;
+            overflow-y: auto;
+            background: #f8fafc;
+        }
+
+        .welcome {
+            text-align: center;
+            color: #64748b;
+            margin-top: 60px;
+        }
+
+        .welcome h3 {
+            color: #1e293b;
+            margin-bottom: 10px;
+        }
+
+        .message {
+            padding: 14px 17px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            max-width: 85%;
+            line-height: 1.5;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+        }
+
+        .user {
+            background: #2563eb;
+            color: white;
+            margin-left: auto;
+            border-bottom-right-radius: 2px;
+        }
+
+        .bot {
+            background: #e2e8f0;
+            color: #1e293b;
+            margin-right: auto;
+            border-bottom-left-radius: 2px;
+        }
+
+        .message strong {
+            display: block;
+            font-size: 12px;
+            margin-bottom: 5px;
+            opacity: 0.8;
+        }
+
+        /* Input area */
+
+        .input-area {
+            padding: 18px;
+            background: white;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        form {
+            display: flex;
+            gap: 10px;
+        }
+
+        input {
+            flex: 1;
+            min-width: 0;
+            padding: 14px;
+            border: 1px solid #cbd5e1;
+            border-radius: 10px;
+            outline: none;
+            font-size: 15px;
+        }
+
+        input:focus {
+            border-color: #2563eb;
+        }
+
+        button {
+            padding: 14px 22px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        /* Footer */
+
+        .footer {
+            text-align: center;
+            padding: 10px;
+            color: #94a3b8;
+            font-size: 11px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                height: 92vh;
+            }
+
+            .chat-area {
+                padding: 15px;
+            }
+
+            button {
+                padding: 12px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h2>Green Valley College</h2>
+        <p>College Information Assistant</p>
+    </div>
+
+    <div class="chat-area">
+
+        {% if not reply %}
+            <div class="welcome">
+                <h3>Welcome!</h3>
+                <p>How can I help you today?</p>
+                <br>
+                <p>Ask me about teachers, sections, rooms, facilities and more.</p>
+            </div>
+        {% else %}
+
+            <div class="message user">
+                <strong>YOU</strong>
+                {{ question }}
+            </div>
+
+            <div class="message bot">
+                <strong>COLLEGE BOT</strong>
+                {{ reply }}
+            </div>
+
+        {% endif %}
+
+    </div>
+
+    <div class="input-area">
+
+        <form method="POST" action="/">
+
+            <input
+                type="text"
+                name="message"
+                placeholder="Ask your question..."
+                required
+                autocomplete="off"
+            >
+
+            <button type="submit">Send</button>
+
+        </form>
+
+    </div>
+
+    <div class="footer">
+        Powered by Green Valley College Assistant
+    </div>
+
+</div>
+
+</body>
+</html> -->
